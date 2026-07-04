@@ -2,3 +2,7 @@ I am a fix file which will be use to fix bugs.
 
 
 fixed one more bug
+
+one more bug was deducted
+
+5th bug was deducted and removed successfully.
