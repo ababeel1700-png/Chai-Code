@@ -6,3 +6,7 @@ fixed one more bug
 one more bug was deducted
 
 5th bug was deducted and removed successfully.
+
+6th bug was deducted.
+
+how to work on git stash
